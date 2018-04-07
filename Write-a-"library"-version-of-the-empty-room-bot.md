@@ -13,7 +13,7 @@ This file contains a basic program that uses the Scala Picobot library. Let's ex
 ---
 
 ```
-import picobot.library._
+import picolib._
 ```
 
 This line imports several pieces of the Scala Picobot library. These pieces let us define rules, load maps, and run the picobot.
@@ -21,7 +21,7 @@ This line imports several pieces of the Scala Picobot library. These pieces let 
 ---
 
 ```
-import picobot.library.displays._
+import picolib.displays._
 ```
 
 This line imports some library elements that let us visualize a picobot as it runs through a map.
