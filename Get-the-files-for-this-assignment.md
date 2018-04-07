@@ -10,7 +10,7 @@ Use our [assignment workflow] to fork the [repository][repo] for this assignment
 
 ## Load the code into IntelliJ
 To load the code into IntelliJ, follow these steps:
-  1. Open IntelliJ. _(If this is the first time you're opening IntelliJ, you might be asked to configure it. Feel free to do so or skip this step.)_
+  1. Open IntelliJ.
   1. From the splash screen, select `Import Project`. Find the directory of your local clone and click `Open`.
   1. Select the option `Import project from external model` and choose `sbt`. Click `Next`.
   1. Click `Finish`.
