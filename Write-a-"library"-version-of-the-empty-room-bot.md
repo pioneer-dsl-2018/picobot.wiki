@@ -42,7 +42,7 @@ Each Picobot program in Scala has three important pieces:
   map = Map(resource("/empty.txt"))
   ```
   This line creates a map object, using the library's `Map` class, which requires a filename that contains the contents of a map.
-  1. **a list of rules**, we we set by assigning a value to the variable `rules`, like so:
+  2. **a list of rules**, we we set by assigning a value to the variable `rules`, like so:
   ```
    rules =
     List(
@@ -55,4 +55,4 @@ Each Picobot program in Scala has three important pieces:
     )
   ```
   These lines create a `List` that has one element: an instance of the library's `Rule` class. Each `Rule` object has four pieces: a current state, a description of the bot's surroundings, a resulting move to make if the surroundings match, and a new state. (There are more details about how to create rules, below.)
-  1. **a call to `run`***, which sets the picobot loose in the map, to follow the list of rules.
+  3. **a call to `run`**, which sets the picobot loose in the map, to follow the list of rules.
