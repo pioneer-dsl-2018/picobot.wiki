@@ -11,6 +11,6 @@ Picobot is a DSL, and there is already an implementation of it in, as an externa
    1. Visit the [Picobot programming environment](https://www.cs.hmc.edu/picobot/), and have a look around. Notice that you can change the map that the Picobot is exploring.
 
 ## Write two Picobot programs
-   1. Write a Picobot program that visits all the cells in the "empty map" (i.e., the first available map--the one that has only border walls). Save your program in a file called `empty.bot`. (There will be instructions for turning it in later.)
-   1. Write a Picobot program that visits all the cells in the "maze map" (i.e., the second available map--the one that looks like a maze). Save your program in a file called `maze.bot`. (There will be instructions for turning it in later.)
+   1. Write a Picobot program that visits all the cells in the "empty map" (i.e., the first available map—the one that has only border walls). Save your program in a file called `empty.bot`. (There will be instructions for turning it in later.)
+   1. Write a Picobot program that visits all the cells in the "maze map" (i.e., the second available map—the one that looks like a maze). Save your program in a file called `maze.bot`. (There will be instructions for turning it in later.)
 
