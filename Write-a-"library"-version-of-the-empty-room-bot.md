@@ -37,11 +37,20 @@ This line is how we create a Picobot program, called `LibraryEmpty`. By extendin
 ---
 
 Each Picobot program in Scala has three important pieces:
-  1. **a map**, which we set by assigning a value to the variable `map`, like so:
+  1. **a map**
+  1. **a list of rules**
+  1. **a call to `run`**
+
+Let's take each part in turn.
+
+### Picobot maps
+We can set the map for a Picobot program like so:
   ```
   map = Map(resource("/empty.txt"))
   ```
-  This line creates a map object, using the library's `Map` class, which requires a filename that contains the contents of a map.
+This line creates a map object, using the Picobot library's `Map` class, which requires a filename that contains the contents of a map. The code then assigns that map object to a variable called `map`. This variable must be defined for every Picobot program.
+
+### Picobot rules
   
   2. **a list of rules**, which we set by assigning a value to the variable `rules`, like so:
   ```
@@ -58,3 +67,7 @@ Each Picobot program in Scala has three important pieces:
   These lines create a `List` that has one element: an instance of the library's `Rule` class. Each `Rule` object has four pieces: a current state, a description of the bot's surroundings, a resulting move to make if the surroundings match, and a new state. (There are more details about how to create rules, below.)
   
   3. **a call to `run`**, which sets the picobot loose in the map, to follow the list of rules.
+
+## Resources
+
+## Next steps
