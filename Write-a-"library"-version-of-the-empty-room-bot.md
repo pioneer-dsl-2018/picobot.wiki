@@ -8,7 +8,7 @@ In this part of the assignment, you'll use an existing Scala library to write a 
 
 In IntelliJ, open the file `src > main > scala > pioneer > LibraryEmpty`. 
 
-This file contains a basic program that uses the Scala Picobot library. Let's examine the key pieces:
+This file contains a basic program that uses the Scala Picobot library. Let's examine the key pieces.
 
 ---
 
@@ -37,9 +37,9 @@ This line is how we create a Picobot program, called `LibraryEmpty`. By extendin
 ---
 
 Each Picobot program in Scala has three important pieces:
-  1. **a map**
-  1. **a list of rules**
-  1. **a call to `run`**
+  1. a map
+  1. a list of rules
+  1. a call to `run`
 
 Let's take each part in turn.
 
@@ -51,22 +51,46 @@ We can set the map for a Picobot program like so:
 This line creates a map object, using the Picobot library's `Map` class, which requires a filename that contains the contents of a map. The code then assigns that map object to a variable called `map`. This variable must be defined for every Picobot program.
 
 ### Picobot rules
-  
-  2. **a list of rules**, which we set by assigning a value to the variable `rules`, like so:
-  ```
-   rules =
-    List(
-      Rule(
-        State(0),
-        Surroundings(Anything, Anything, Anything, Anything),
-        StayHere,
-        State(0)
-      )
-    )
-  ```
-  These lines create a `List` that has one element: an instance of the library's `Rule` class. Each `Rule` object has four pieces: a current state, a description of the bot's surroundings, a resulting move to make if the surroundings match, and a new state. (There are more details about how to create rules, below.)
-  
-  3. **a call to `run`**, which sets the picobot loose in the map, to follow the list of rules.
+The rules describe how a bot moves. The picobot library's `Rule` class describes a rule. Each `Rule` has four pieces:
+   - a current state
+   - a description of the bot's surroundings
+   - a resulting move to make if the surroundings match
+   - a new state
+
+Here is an example of a rule:
+```
+Rule(
+  State(0), 
+  Surroundings(Open, Anything, Anything, Anything),
+  North,
+  State(0)
+)
+```
+
+This rule starts in state 0, matches a surroundings where there is no wall to the north, moves the bot one step to the north, and stays in state 0.
+
+More details about rules are below.
+
+#### States 
+States are created using the `State` class, which takes a number or a string that corresponds to the name of the state.
+
+#### Surroundings
+Surroundings describe the environment around the bot: to the North, East, West, and South.
+
+The `Surroundings` class describes a bot's surroundings. Each `Surroundings` has four parts—one for each of the directions surrounding a bot (i.e., NEWS). The value for each direction can be one of the following:
+      - `Open`, which matches if there is no wall in the corresponding direction
+      - `Blocked`, which matches if there is a wall in the corresponding direction
+      - `Anything`, which matches regardless of what's lies in the corresponding direction
+
+#### Resulting moves
+The following values are valid resulting moves:
+  - `North`: take one step to the north
+  - `East`: take one step to the east
+  - `West`: take one step to the west
+  - `South`: take one step to the south
+  - `StayHere`: don't move
+
+## Write 
 
 ## Resources
 
