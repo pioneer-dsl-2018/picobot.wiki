@@ -10,7 +10,7 @@ object Program extends PicobotGUIApp {
 }
 ```
 
-This file contains a basic program that uses the Scala Picobot library. Let's examine each of the pieces.
+Let's examine each of the pieces.
 
 ---
 
