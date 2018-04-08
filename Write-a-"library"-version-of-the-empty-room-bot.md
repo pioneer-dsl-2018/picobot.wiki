@@ -75,12 +75,12 @@ More details about rules are below.
 States are created using the `State` class, which takes a number or a string that corresponds to the name of the state.
 
 #### Surroundings
-Surroundings describe the environment around the bot: to the North, East, West, and South.
+The `Surroundings` class describes the environment around the bot: to the North, East, West, and South.
 
-The `Surroundings` class describes a bot's surroundings. Each `Surroundings` has four parts—one for each of the directions surrounding a bot (i.e., NEWS). The value for each direction can be one of the following:
-      - `Open`, which matches if there is no wall in the corresponding direction
-      - `Blocked`, which matches if there is a wall in the corresponding direction
-      - `Anything`, which matches regardless of what's lies in the corresponding direction
+Each `Surroundings` has four parts—one for each of the directions surrounding a bot (i.e., NEWS). The value for each direction can be one of the following:
+  - `Open`, which matches if there is no wall in the corresponding direction
+  - `Blocked`, which matches if there is a wall in the corresponding direction
+  - `Anything`, which matches regardless of what's lies in the corresponding direction
 
 #### Resulting moves
 The following values are valid resulting moves:
