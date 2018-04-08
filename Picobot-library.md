@@ -1,8 +1,16 @@
 ## A Picobot program in Scala
 
-In IntelliJ, open the file `src > main > scala > pioneer > LibraryEmpty`. 
+A basic Picobot program in Scala likes like this:
+```
+import picolib._
+import picolib.displays._
 
-This file contains a basic program that uses the Scala Picobot library. Let's examine the key pieces.
+object Program extends PicobotGUIApp {
+  …
+}
+```
+
+This file contains a basic program that uses the Scala Picobot library. Let's examine each of the pieces.
 
 ---
 
@@ -23,10 +31,10 @@ This line imports some library elements that let us visualize a picobot as it ru
 ---
 
 ```
-object LibraryEmpty extends PicobotGUIApp
+object Program extends PicobotGUIApp
 ```
 
-This line is how we create a Picobot program, called `LibraryEmpty`. By extending `PicobotGUIApp`, we're creating a graphical application that shows the picobot's progress as it navigate's a map using the program's rules.
+This line is how we create a Picobot program. By extending `PicobotGUIApp`, we're creating a graphical application that shows the picobot's progress as it navigates a map using the program's rules.
 
 ---
 
@@ -38,6 +46,7 @@ Each Picobot program in Scala has three important pieces:
 Let's take each part in turn.
 
 ### Picobot maps
+
 We can set the map for a Picobot program like so:
   ```
   map = Map(resource("/empty.txt"))
@@ -45,6 +54,7 @@ We can set the map for a Picobot program like so:
 This line creates a map object, using the Picobot library's `Map` class, which requires a filename that contains the contents of a map. The code then assigns that map object to a variable called `map`. This variable must be defined for every Picobot program.
 
 ### Picobot rules
+
 The rules describe how a bot moves. The picobot library's `Rule` class describes a rule. Each `Rule` has four pieces:
    - a current state
    - a description of the bot's surroundings
@@ -66,9 +76,11 @@ This rule starts in state 0, matches a surroundings where there is no wall to th
 More details about rules are below.
 
 #### States 
+
 States are created using the `State` class, which takes a number or a string that corresponds to the name of the state.
 
 #### Surroundings
+
 The `Surroundings` class describes the environment around the bot: to the North, East, West, and South.
 
 Each `Surroundings` has four parts—one for each of the directions surrounding a bot (i.e., NEWS). The value for each direction can be one of the following:
@@ -77,6 +89,7 @@ Each `Surroundings` has four parts—one for each of the directions surrounding 
   - `Anything`, which matches regardless of what's lies in the corresponding direction
 
 #### Resulting moves
+
 The following values are valid resulting moves:
   - `North`: take one step to the north
   - `East`: take one step to the east
