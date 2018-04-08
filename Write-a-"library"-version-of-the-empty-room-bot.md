@@ -8,6 +8,8 @@ In this part of the assignment, you'll use an existing Scala library to write a 
 
 Read [[this page|Picobot-library]] about the provided library for Picobot. You'll need this information to write your first Scala Picobot program.
 
+As you read, you might want to have open the file `src > main > scala > pioneer > LibraryEmpty`, to see an example of a Scala Picobot program.
+
 ## Write an empty-room program
 
 Modify the file `src > main > scala > pioneer > LibraryEmpty` and add rules that describe how to navigate the empty-room map. You should need to modify only the list of rules. Be sure to place the rules inside the call to `List`, separated with commas, like so:
