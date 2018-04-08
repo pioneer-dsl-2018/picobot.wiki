@@ -1,6 +1,6 @@
 ## A Picobot program in Scala
 
-A basic Picobot program in Scala likes like this:
+A basic Picobot program in Scala looks like this:
 ```
 import picolib._
 import picolib.displays._
