@@ -24,7 +24,7 @@ Let's double-check that your code is loaded and that IntelliJ. We'll do so by ru
 
 ![running-picobot](https://user-images.githubusercontent.com/2831333/38458411-ec260c1a-3a52-11e8-8115-bfa68cd65cde.png)
 
-   4. If the code doesn't compile or the window doesn't display, post a message on [Schoology], with as much descriptive detail as you can (e.g., the steps you took, what happened, any error messages, screen shots, etc.). Please be sure to post in the Updates part of the course. That way, I'll get an email and be able to respond quickly.
+   4. If the code doesn't compile or the window doesn't display, post a message on [Schoology], with as much descriptive detail as you can (e.g., the steps you took, what happened, any error messages, screen shots, etc.). **Please be sure to post in the Updates part of the course.** That way, I'll get an email and be able to respond quickly.
 
 ## Next steps
 Now that the code is loaded in IntelliJ, you're ready to 
