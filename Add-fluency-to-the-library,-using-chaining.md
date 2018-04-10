@@ -35,6 +35,10 @@ object APIEmpty extends PicobotGUIApp {
 }
 ```
 
+**Add this program and its contents to the `pioneer` package, in a file 
+called `APIEmpty.scala`.** Be sure to add and commit it to your 
+repository.
+
 A few things to notice about this program:
    - The program uses chaining, which is provided by the `Robot` class.
    - The `Robot` class has three methods:
