@@ -23,7 +23,7 @@ rules =
   )
 ```
 
-It should be relatively straightforward (although a little tedious) to translate your empty-room program from official Picobot notation to the Scala library.
+It should be relatively straightforward (although a little tedious) to translate your empty-room program from original Picobot notation to the Scala library.
 
 ## Next steps
 
