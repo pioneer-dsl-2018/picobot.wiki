@@ -45,6 +45,7 @@ A few things to notice about this program:
         1. "When `<direction>` becomes blocked, stop moving in that direction."
       - `goto(<state>)`: corresponds to a rule that says, "Transition to 
         `<state>`, without moving."
+   - The `Robot` class has a `rules` field.
 
 ## Implementing the API
 
@@ -58,6 +59,7 @@ Additionally, a `Robot` should have a field called `rules`, which holds all the
 `Picobot` rules created through calls to `step`, `sweep`, and `goto`.
 The easiest way to do this is to declare `rules` to be a `var` of type
 `List[Rule]`. The `Robot` methods can then assign new values to the variable.
+The provided code already declares this field for you.
 
 A big difference between the library and the API is that the user doesn't 
 provide state numbers. Your `Robot` class will need to provide the state
