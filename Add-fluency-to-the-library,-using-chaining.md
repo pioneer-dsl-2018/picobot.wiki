@@ -82,5 +82,5 @@ Remember also that you can (and should!) ask questions on Schoology!
 
 ## Next steps
 
-In the next part of the assignment, you'll build on your API to make Picobot
-more of an internal DSL.
+In the next part of the assignment, you'll build on your API to 
+[[make Picobot more of an internal DSL|Remove-the-host-flavor,-to-create-an-internal-DSL]].
