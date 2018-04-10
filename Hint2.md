@@ -1,0 +1,1 @@
+Take a look at what we discussed during our last group session.
