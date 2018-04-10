@@ -35,6 +35,9 @@ object InternalEmpty extends PicobotGUIApp with NaturalLanguage {
 }
 ```
 
+**Add this program and its contents to the `pioneer` package, in a file 
+called `InternalEmpty.scala`.**
+
 Notice that the program now extends `NaturalLanguage`, a trait whose
 implementation will be provided by you.
 
@@ -58,13 +61,13 @@ possible for the user to write rules such as this:
 
 There's not much code to write, but it might take some thought to come up with
 the code. Here are some hints, in case you get stuck:
-   - [[Hint 1]]
-   - [[Hint 2]]
-   - [[Hint 3]]
-   - [[Hint 4]]
-   - [[Hint 5]]
+   - [[Hint 1 | Hint1]]
+   - [[Hint 2 | Hint2]]
+   - [[Hint 3 | Hint3]]
+   - [[Hint 4 | Hint4]]
+   - [[Hint 5 | Hint5]]
 
 ## Next steps
 
-You've finished with this part of the assignment. Remember to submit a pull
-request and peer-review and answer discussion questions.
+You've finished with this part of the assignment. Remember to 
+[[submit a pull request and peer-review and answer discussion questions | Peer-review-and-discussion-questions]].
