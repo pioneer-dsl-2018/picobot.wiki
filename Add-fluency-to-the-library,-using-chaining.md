@@ -77,7 +77,6 @@ the user can expect that each method call corresponds to one new state.
 
 For writing classes:
    - https://docs.scala-lang.org/tour/classes.html
-   - [Slides from class]()
 
 For working with lists:
    - The official [Scala documentation](https://www.scala-lang.org/api/2.12.5/scala/collection/immutable/List.html)
