@@ -36,7 +36,8 @@ object InternalEmpty extends PicobotGUIApp with NaturalLanguage {
 ```
 
 **Add this program and its contents to the `pioneer` package, in a file 
-called `InternalEmpty.scala`.**
+called `InternalEmpty.scala`.** Be sure to add and commit it to your 
+repository.
 
 Notice that the program now extends `NaturalLanguage`, a trait whose
 implementation will be provided by you.
