@@ -27,4 +27,5 @@ It should be relatively straightforward (although a little tedious) to translate
 
 ## Next steps
 
-Now it's time to put your language-implementer hat on and [make it easier for people to write Picobot programs](Add-fluency-to-the-library%2C-using-chaining).
+Now it's time to put your language-implementer hat on and 
+[[make it easier for people to write Picobot programs|Add-fluency-to-the-library,-using-chaining]].
