@@ -1,5 +1,8 @@
 ## Overview
 
+In this part of the assignment, you'll remove a bit of Scala's host flavor, using tricks
+we've learned for implementing internal DSLs.
+
 ## Design
 
 When you're done, the user should be able to write the following program, to
