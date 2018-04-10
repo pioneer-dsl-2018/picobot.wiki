@@ -17,7 +17,7 @@ To load the code into IntelliJ, follow these steps:
   1. IntelliJ will read the files and configure the project, which might take a little while. When it's done, you'll see a list of folders and files on the left side of IntelliJ.
 
 ## Make sure the code loaded properly
-Let's double-check that your code is loaded and that IntelliJ is properly configured for Scala. We'll do so by running some tests that I've included with this project. To run the tests:
+Let's double-check that your code is loaded and that IntelliJ. We'll do so by running a basic Picobot program:
    1. Expand the `src` folder, then keep expanding the following folders: `main` > `scala` > `pioneer`.
    1. Inside this folder, you should see the file `LibraryEmpty`. Right-click on the file and select `Run 'LibraryEmpty'`. 
    1. IntelliJ will compile the code, which may take awhile. Once the code is compiled, a window should pop up, showing a picobot in an empty room. Right now, the picobot won't do much—it doesn't know how to navigate the room. But, if the window displays, then we're ready to go. 
