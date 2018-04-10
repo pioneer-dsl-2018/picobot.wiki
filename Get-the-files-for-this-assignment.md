@@ -16,7 +16,7 @@ To load the code into IntelliJ, follow these steps:
   1. Click `Finish`.
   1. IntelliJ will read the files and configure the project, which might take a little while. When it's done, you'll see a list of folders and files on the left side of IntelliJ.
 
-## Make sure the code is loaded properly
+## Make sure the code loaded properly
 Let's double-check that your code is loaded and that IntelliJ is properly configured for Scala. We'll do so by running some tests that I've included with this project. To run the tests:
    1. Expand the `src` folder, then keep expanding the following folders: `main` > `scala` > `pioneer`.
    1. Inside this folder, you should see the file `LibraryEmpty`. Right-click on the file and select `Run 'LibraryEmpty'`. 
