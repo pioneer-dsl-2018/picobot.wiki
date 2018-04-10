@@ -51,7 +51,7 @@ We can set the map for a Picobot program like so:
   ```
   map = Map(resource("/empty.txt"))
   ```
-This line creates a map object, using the Picobot library's `Map` class, which requires a filename that contains the contents of a map. The code then assigns that map object to a variable called `map`. This variable must be defined for every Picobot program.
+This line creates a map object, using the Picobot library's `Map` class, which requires a filename that contains the contents of a map. The code then assigns that map object to a value called `map`. This value must be defined for every Picobot program.
 
 ### Picobot rules
 
