@@ -57,7 +57,9 @@ You'll be largely on your own to implement the API. Here are some guidelines
 that may help you:
 
 You'll want to implement the `Robot` class, with at least three methods: 
-`step`, `sweep`, and `goto`. 
+`step`, `sweep`, and `goto`. The `step` and `sweep` methods take arguments of 
+type `picolib.MoveDirection`. The `goto` method take an `Int` that is a 
+rule number.
 
 Additionally, a `Robot` should have a field called `rules`, which holds all the
 `Picobot` rules created through calls to `step`, `sweep`, and `goto`.
