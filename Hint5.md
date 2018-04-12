@@ -1,2 +1,1 @@
-If you're still stuck, take a look at the sample solution and try to figure
-out how / why it works.
+If you're still stuck, take a look at the [sample solution](https://github.com/pioneer-dsl-2018/picobot/pull/1) and try to figure out how / why it works.
