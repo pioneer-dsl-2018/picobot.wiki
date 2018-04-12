@@ -80,6 +80,9 @@ the user can expect that each method call corresponds to one new state.
 For writing classes:
    - https://docs.scala-lang.org/tour/classes.html
 
+For working with case classes:
+   - https://docs.scala-lang.org/tour/pattern-matching.html#matching-on-case-classes
+
 For working with lists:
    - The official [Scala documentation](https://www.scala-lang.org/api/2.12.5/scala/collection/immutable/List.html)
 
