@@ -1,1 +1,1 @@
-The implicit class probably needs to manage state numbers for the `Robot`.
+The implicit conversion probably needs to manage state numbers for the `Robot`.
